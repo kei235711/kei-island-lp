@@ -1,0 +1,10 @@
+export { AiForecastSection } from "@/components/sections/AiForecastSection";
+export { CompanySection } from "@/components/sections/CompanySection";
+export { FaqSection } from "@/components/sections/FaqSection";
+export { FinalCtaSection } from "@/components/sections/FinalCtaSection";
+export { FlowSection } from "@/components/sections/FlowSection";
+export { HeroSection } from "@/components/sections/HeroSection";
+export { ProblemSection } from "@/components/sections/ProblemSection";
+export { ResultsSection } from "@/components/sections/ResultsSection";
+export { ServicesSection } from "@/components/sections/ServicesSection";
+export { TestimonialsSection } from "@/components/sections/TestimonialsSection";
