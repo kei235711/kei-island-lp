@@ -1,7 +1,7 @@
 export const siteConfig = {
   name: "株式会社けいアイランド",
   shortName: "けいアイランド",
-  url: "https://kei-island-lp.vercel.app",
+  url: "https://lp-vercel-lp-next-js-app.vercel.app",
   ogImage:
     "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&h=630&q=85",
   description:
